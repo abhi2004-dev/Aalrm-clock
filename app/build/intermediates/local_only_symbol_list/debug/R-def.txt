@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+id btnAddAlarm
+id btnCancel
+id btnDelete
+id btnDismiss
+id btnEdit
+id btnPickRingtone
+id btnPickTime
+id btnSave
+id btnSnooze
+id etAlarmLabel
+id recyclerViewAlarms
+id switchAlarmToggle
+id tvAlarmLabel
+id tvAlarmTime
+id tvCurrentDate
+id tvCurrentTime
+id tvRingingTime
+layout activity_alarm_ringing
+layout activity_main
+layout dialog_alarm_edit
+layout item_alarm

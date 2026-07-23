@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\abhis\\.gradle\\daemon\\8.5\\com.codsoft.alarm.app-merged_res-31:\\layout_item_alarm.xml.flat",
+        "source": "C:\\Users\\abhis\\.gradle\\daemon\\8.5\\com.codsoft.alarm.app-main-33:\\layout\\item_alarm.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhis\\.gradle\\daemon\\8.5\\com.codsoft.alarm.app-merged_res-31:\\layout_activity_alarm_ringing.xml.flat",
+        "source": "C:\\Users\\abhis\\.gradle\\daemon\\8.5\\com.codsoft.alarm.app-main-33:\\layout\\activity_alarm_ringing.xml"
+    },
+    {
+        "merged": "C:\\Users\\abhis\\.gradle\\daemon\\8.5\\com.codsoft.alarm.app-merged_res-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\abhis\\.gradle\\daemon\\8.5\\com.codsoft.alarm.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.codsoft.alarm.app-merged_res-31:/layout_dialog_alarm_edit.xml.flat",
+        "source": "com.codsoft.alarm.app-main-33:/layout/dialog_alarm_edit.xml"
+    },
+    {
+        "merged": "com.codsoft.alarm.app-merged_res-31:/layout_item_alarm.xml.flat",
+        "source": "com.codsoft.alarm.app-main-33:/layout/item_alarm.xml"
+    }
+]
