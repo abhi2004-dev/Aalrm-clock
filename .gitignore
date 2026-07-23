@@ -1,0 +1,34 @@
+Set-Content -Path ".gitignore" -Value @"
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle files
+.gradle/
+build/
+app/build/
+
+# Local configuration file (hides your specific Android SDK path)
+local.properties
+
+# IDE files (Android Studio / IntelliJ / VS Code)
+*.iml
+.idea/
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+"@
